@@ -1,0 +1,3 @@
+The METABRIC dataset is intentionally not bundled with this public portfolio edition.
+Obtain it from an authorized source and comply with its applicable terms.
+Install the Python libraries imported by the notebook in your own environment.

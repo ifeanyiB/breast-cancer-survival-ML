@@ -1,52 +1,27 @@
-# 🧬 Breast Cancer Survival Prediction (METABRIC Dataset)
+# Breast Cancer Overall Survival Analysis
 
-## 📌 Overview  
-This project predicts **5-year and 10-year overall survival** in breast cancer patients using the **METABRIC** dataset.  
-It was developed as part of my Machine Learning coursework for the MSc in Digital Health & Data Science.
+## Project overview
+This project explores survival modelling for breast cancer patients using the METABRIC dataset. It was completed as part of an MSc in Digital Health and Data Science.
 
-## 🎯 Objectives  
-- Build reliable ML models for survival prediction  
-- Identify clinical features strongly associated with mortality  
-- Compare ML model performance  
-- Provide insights relevant for oncology decision support
+## Methods represented in the notebook
+- Cox proportional hazards modelling
+- CoxNet
+- Random Survival Forest
 
-## 🧠 Methods  
-### Models Used  
-- Logistic Regression  
-- Random Forest  
-- XGBoost
+The notebook documents the analysis workflow. Saved cell outputs have been cleared in this public portfolio edition. Results should be interpreted from the final thesis and the original private working copy, not inferred from this output-free notebook.
 
-### Feature Engineering  
-- Handling missing values  
-- Standard scaling  
-- Encoding clinical variables  
-- Outlier handling  
+## Dataset
+The METABRIC dataset is not included in this repository. Users must obtain the dataset from its authorized source and comply with its applicable access, citation, and use conditions.
 
-### Evaluation Metrics  
-- Accuracy  
-- Precision/Recall  
-- F1-score  
-- Confusion Matrix  
+## Run the notebook
+1. Obtain authorized access to the METABRIC dataset.
+2. Install the Python packages required by the notebook.
+3. Configure the dataset path in the notebook for your local environment.
+4. Open `METABRIC_Survival_Analysis.ipynb` in Jupyter Notebook or JupyterLab.
+5. Run the cells in order.
 
-**Best Model:** Random Forest  
-**Best F1-score:** 0.71
+## Portfolio edition and private academic submission
+This repository is a public portfolio edition containing the analysis notebook without saved execution outputs. The full academic submission, including the thesis document and the original notebook with its saved outputs, is retained separately by the author and is not included here.
 
----
-
-## 📊 Key Findings  
-- Tumor size, lymph node status, age, and tumor grade were the strongest predictors  
-- Ensemble methods outperformed linear models  
-- Balanced datasets improved recall (important in oncology)
-
----
-
-## 🛠 Tech Stack  
-- Python  
-- Pandas, NumPy  
-- Scikit-learn  
-- Matplotlib / Seaborn  
-- Jupyter Notebook  
-
----
-
-## 📁 Repository Structure  
+## Scope
+This is an academic research project and not a clinically validated tool. It must not be used to make patient-care decisions.
